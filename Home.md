@@ -31,3 +31,8 @@ via infrared.
 Connected sensors: light, movement, leakage of water, temperature, humidity, reed switches, buttons, and so on.
 Connecting to CCTV system: video recorders and IP-cameras support for HTTP MJPEG.
 The system is suitable for private homes, apartments, small business facilities.
+
+
+***
+
+Also project available on: [launchpad](https://launchpad.net/hjhome)
