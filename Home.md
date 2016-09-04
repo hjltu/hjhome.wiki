@@ -1,4 +1,4 @@
-### Hi, its a project my small low cost home automation system. I using arduino and raspberryPI. MQTT clients (arduino, esp8266) connected to mqtt server mosquitto (raspberryPi), NodeJS and WebSocket.
+### Hi, its a project my small low cost home automation system. I using arduino and raspberryPI. MQTT clients (arduino, esp8266) connected to mqtt server mosquitto (raspberryPi), NodeJS and WebSocket. [Youtube](https://www.youtube.com/playlist?list=PLPgySVOFOYDQU_b3lny9g3SBTuuV2YO6m)
 
 ***
 
