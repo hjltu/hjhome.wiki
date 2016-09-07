@@ -35,4 +35,4 @@ The system is suitable for private homes, apartments, small business facilities.
 
 ***
 
-Also project available on: [launchpad](https://launchpad.net/hjhome)
+Project available on: [launchpad](https://launchpad.net/hjhome)
